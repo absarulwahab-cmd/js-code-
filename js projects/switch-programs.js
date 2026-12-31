@@ -1,10 +1,10 @@
-// Logic:
-// 1. Store an input value in a variable.
+
 // 2. Use switch to compare the value with each possible option.
 // 3. Display the matching result with console.log().
 // 4. Use default when the input is not valid.
 
 // 1) Day of the week
+//logic the program print the day according to the number if its 1 so the first day of the week if its 4, the 4th day of the weeek
 let dayNumber = 3;
 
 switch (dayNumber) {
@@ -33,7 +33,7 @@ switch (dayNumber) {
     console.log("Invalid day number");
 }
 
-// 2) Month of the year
+// 2) Month of the year same as previosu
 let monthNumber = 8;
 
 switch (monthNumber) {
@@ -77,7 +77,7 @@ switch (monthNumber) {
     console.log("Invalid month number");
 }
 
-// 3) Calculator
+// 3) Calculator a program that could do basic maths 
 let firstNumber = 20;
 let secondNumber = 5;
 let operator = "*";
@@ -103,7 +103,7 @@ switch (operator) {
     console.log("Invalid operator");
 }
 
-// 4) Number in words
+// 4) Number in words 
 let number = 4;
 
 switch (number) {
